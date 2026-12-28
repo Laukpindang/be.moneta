@@ -6,7 +6,7 @@ import { AppService } from './app.service';
 import { PrismaModule } from './prisma/prisma.module';
 import { AuthModule } from './auth/auth.module';
 import { SupabaseModule } from './supabase/supabase.module';
-import { FilesModule } from './files/files.module';
+import { StorageModule } from './storage/storage.module';
 
 @Module({
   imports: [
@@ -14,7 +14,7 @@ import { FilesModule } from './files/files.module';
     PrismaModule,
     AuthModule,
     SupabaseModule,
-    FilesModule,
+    StorageModule,
   ],
   controllers: [AppController],
   providers: [AppService],
