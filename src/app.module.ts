@@ -7,6 +7,8 @@ import { PrismaModule } from './prisma/prisma.module';
 import { AuthModule } from './auth/auth.module';
 import { SupabaseModule } from './supabase/supabase.module';
 import { StorageModule } from './storage/storage.module';
+import { AllocationsModule } from './allocations/allocations.module';
+import { TransactionsModule } from './transactions/transactions.module';
 
 @Module({
   imports: [
@@ -15,6 +17,8 @@ import { StorageModule } from './storage/storage.module';
     AuthModule,
     SupabaseModule,
     StorageModule,
+    AllocationsModule,
+    TransactionsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
